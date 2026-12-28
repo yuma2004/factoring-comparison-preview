@@ -1,0 +1,193 @@
+:root {
+  --navy: #071f46;
+  --green: #10733c;
+  --soft: #eef5f0;
+  --line: #dce3e8;
+  --muted: #526478;
+  --gold: #906913;
+  color: var(--navy);
+  background: #f1f3f5;
+  font: 15px/1.75 "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+* { box-sizing:border-box }
+body,h1,h2,h3,h4,p,dl,dd,fieldset { margin:0 }
+a { color:inherit; text-underline-offset:4px }
+button,summary,label { cursor:pointer }
+button { border:0; font:inherit; color:inherit; background:none }
+svg { width:22px; fill:none; stroke:currentColor; stroke-width:1.8 }
+img { display:block; width:100%; object-fit:cover }
+:focus-visible { outline:3px solid #2377b2; outline-offset:3px }
+[id] { scroll-margin-top:16px }
+.is-filter-hidden,[hidden],.mobile-footer-details,.audience,.filter-option i,.info-grid dt span { display:none!important }
+.visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+.lp-shell { max-width:750px; margin:auto; background:white }
+.site-header,.brand,.global-nav,.nav-item,.site-actions,.ranking-actions,.filter-actions,.column-card-head,.faq-cta { display:flex; align-items:center; justify-content:space-between; gap:12px }
+.menu-toggle { display:none }
+.site-header { position:relative; padding:15px 20px }
+.brand,.nav-item,.hero a,.company-cell a,.site-button,.ranking-actions a,.top3-site-button,.faq-cta a { text-decoration:none; font-weight:800 }
+.brand { gap:5px; font-size:19px; letter-spacing:-.04em }
+.brand-mark { width:36px; color:var(--green); stroke:none }
+.brand-text span:last-child,.nav-item:hover,.section-label,.green-text,.column-tag,.column-read,.faq-a,.detail-more-button { color:var(--green) }
+.nav-item { font-size:13px; gap:4px }
+.nav-item svg { width:17px; color:var(--green) }
+.hero { padding:52px 7%; background:linear-gradient(90deg,#fffaf3d9,transparent 82%),url(../assets/fv-hero-desktop.png) center/cover }
+.hero p { display:inline-block; background:var(--navy); color:white; padding:3px 14px; font-weight:bold; font-size:14px }
+h1 { font-size:clamp(31px,6.8vw,51px); line-height:1.22; margin:13px 0 19px; letter-spacing:-.055em; text-shadow:0 1px 6px white }
+h1 strong { display:block; color:var(--green); font-size:1.17em }
+.hero a { display:inline-block; background:#fffffff2; padding:8px 16px; border-radius:4px; font-size:14px; box-shadow:0 2px 6px #071f461a }
+.band { text-align:center; color:white; background:var(--green); padding:13px 0; font-weight:bold; letter-spacing:.04em }
+.audience-switch-section,.comparison-section,.ranking-detail-section,.column-section,.faq-section { padding:28px 22px }
+.audience-switch-section { padding-bottom:0 }
+.audience-switch { display:flex; gap:4px; padding:4px; background:#edf1f5; border-radius:8px }
+.audience-tab { flex:1; font-weight:bold; padding:9px; border-radius:5px }
+.audience-tab.is-active { background:var(--navy); color:white }
+h2 { text-align:center; font-size:24px; line-height:1.4 }
+h3 { font-size:20px }
+.ad,.data-note,.ranking-detail-note,.hint,.ag-disclaimer,.ag-condition-link,.filter-result-status { display:block; font-size:12px; line-height:1.65; color:var(--muted); margin-top:8px; font-weight:500 }
+.ad { border-left:3px solid var(--green); padding:8px 12px; margin:14px 0; background:#f6faf7 }
+.ad b,.ag-condition-link { color:var(--green); font-weight:bold }
+.ad b { margin-right:5px }
+/* Each summary row keeps the original filter and link targets. */
+.comparison-table,.comparison-table tbody { display:block }
+.comparison-table tr:has(.rank) {
+  position:relative; display:grid; align-items:center;
+  grid-template-columns:24% repeat(3,minmax(0,1fr));
+  gap:12px 10px; padding:18px 18px 18px 0; margin-bottom:14px;
+  border:1px solid var(--line); border-radius:10px; overflow:hidden;
+}
+.comparison-table tr:has(.rank-gold),.rank-one.ranking-card { border-color:#c6a151; background:linear-gradient(125deg,#fff8e7,white 78%) }
+.company-cell { grid-column:2/5; grid-row:1; padding-left:88px; font-size:21px; line-height:1.5 }
+.paytner-point { display:block; font-size:13px; color:var(--green); font-weight:bold; margin-top:5px }
+.scene { position:absolute; top:0; left:0; width:23%; height:100%; object-position:65% center }
+.rank,.rank-ribbon,.medal { padding:3px 10px; border-radius:4px; color:white; background:#586b80; font-weight:bold; font-size:13px; white-space:nowrap }
+.rank { grid-area:1/2; justify-self:start; align-self:start }
+.rank-gold,.rank-one .rank-ribbon,.medal.gold { background:var(--gold) }
+.comparison-table td:nth-last-child(4) { grid-column:2 }
+.comparison-table td:nth-last-child(4)::before { content:"手数料" }
+.comparison-table td:nth-last-child(3)::before { content:"入金速度" }
+.comparison-table td:nth-last-child(2)::before { content:"買取額" }
+.comparison-table td::before { display:block; font-size:12px; color:var(--muted); font-weight:500 }
+.comparison-table td:nth-last-child(-n+4) { align-self:start; font-weight:bold }
+.comparison-table td:last-child { grid-column:2/5 }
+.site-actions { flex-direction:row-reverse }
+.site-button,.detail-site-button,.compare-button,.top3-site-button,.faq-cta a { display:block; text-align:center; padding:10px; border-radius:5px; font-size:14px; font-weight:bold }
+.site-button { flex:1 }
+.detail { border:1px solid var(--line); background:white }
+.primary,.compare-button,.detail-site-button,.top3-site-button,.faq-cta a { background:var(--green); color:white; transition:background .18s }
+:is(.primary,.compare-button,.detail-site-button,.top3-site-button,.faq-cta a):hover { background:#064829 }
+.filter-section,.faq-cta { margin:32px 0; background:var(--soft); padding:22px; border-radius:8px }
+.filter-instruction { font-size:18px; font-weight:bold; text-align:center }
+fieldset { border:none; padding:0; margin:14px 0; min-width:0 }
+legend { font-weight:bold; font-size:14px; margin-bottom:5px }
+.option-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:6px }
+.option-grid-2 { grid-template-columns:repeat(4,1fr) }
+.filter-option { background:white; border:1px solid var(--line); padding:10px 0; border-radius:4px; text-align:center; font-size:13px; font-weight:bold }
+.filter-option input { accent-color:var(--green); vertical-align:middle; margin:0 }
+.is-selected { border-color:var(--green); color:var(--green) }
+.compare-button,.detail-site-button { flex:1; padding:13px; font-size:16px }
+.reset-button { font-size:13px }
+.reset-button svg { vertical-align:middle }
+.filter-result-status { text-align:center }
+.filter-result-status span { margin-left:8px }
+.top3-table-wrap { overflow:auto; margin-top:14px }
+.top3-table { width:100%; min-width:640px; table-layout:fixed; border-spacing:0; font-size:14px; text-align:center }
+.top3-table :is(th,td) { padding:12px 8px; border-bottom:1px solid var(--line); border-right:1px solid var(--line) }
+.top3-table th:first-child { width:100px; position:sticky; left:0; background:var(--green); color:white }
+.top3-table thead th { vertical-align:top; background:var(--soft) }
+.top3-table :is(th,td):nth-child(2) { background:#fff9ea }
+.top3-thumb img { height:95px; margin:10px auto; border-radius:4px }
+.top3-detail-button { display:block; margin-top:8px }
+.hint { display:none }
+.ranking-detail-section { background:#f6f8fa }
+.section-label,.ranking-detail-lead,.column-lead,.faq-heading { text-align:center }
+.section-label { font-weight:bold }
+.ranking-detail-lead,.column-lead,.faq-heading p { color:var(--muted); margin-top:8px; font-size:14px }
+.ranking-card { position:relative; border:1px solid var(--line); background:white; margin:24px 0; padding:24px; border-radius:10px }
+.rank-ribbon { position:absolute; top:29px }
+.ranking-left h3 { padding-left:88px; font-size:23px }
+.service-catch { font-weight:bold; margin-top:12px }
+.service-visual { margin-top:18px; display:grid; grid-template-columns:40% 1fr; gap:18px; align-items:center; background:var(--soft); border-radius:6px; overflow:hidden }
+.service-visual-link img,.service-visual-link { height:100%; min-height:150px }
+.service-visual div { padding:14px 12px 14px 0; font-size:13px }
+.service-visual strong { display:block; font-size:18px; color:var(--green) }
+h4 { font-size:17px; margin:24px 0 12px; padding-left:10px; border-left:4px solid var(--green) }
+.info-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line) }
+.info-grid div { background:white; padding:12px }
+.info-grid dt { color:var(--muted); font-size:12px }
+dd { font-weight:bold }
+.point-list { background:var(--soft); padding:16px 16px 16px 34px }
+.point-list li::marker { color:var(--green) }
+.editor-comment p { margin-top:8px; font-size:14px }
+.ranking-actions { margin-top:20px }
+.column-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:22px }
+.column-card { border-top:1px solid var(--line); padding:14px 0; font-size:14px }
+.column-card h3,.faq-cta h3 { font-size:17px }
+.column-card-head svg { width:44px; color:var(--green); stroke-width:3 }
+.column-read { display:block; text-align:right; font-weight:bold }
+.faq-list { margin-top:24px }
+.faq-item { border-top:1px solid var(--line) }
+summary,.faq-answer { display:flex; gap:12px; padding:16px 0; list-style:none }
+summary::-webkit-details-marker { display:none }
+.faq-toggle { margin-left:auto }
+.faq-toggle::after { content:"＋" }
+[open] .faq-toggle::after { content:"−" }
+.faq-answer { padding-top:0; font-size:14px }
+.faq-q,.faq-a { font-weight:bold }
+.faq-cta { font-size:13px; margin-bottom:0 }
+.faq-cta svg { display:none }
+.faq-cta a { flex-shrink:0 }
+.simple-footer { background:var(--navy); color:white; text-align:center; padding:28px 10px; font-size:13px }
+.simple-footer-nav a { margin:0 8px }
+.simple-footer-copy { margin-top:14px; font-size:12px }
+@media (max-width:720px) {
+  .menu-toggle { display:grid!important; gap:5px; padding:10px }
+  .menu-toggle span { background:var(--navy); width:22px; height:2px }
+  .global-nav { display:none; position:absolute; inset:100% 0 auto; background:white; padding:14px 20px; box-shadow:0 8px 12px #071f4612; z-index:2 }
+  .global-nav.is-open { display:grid; grid-template-columns:1fr 1fr }
+  .nav-item { justify-content:start; padding:8px }
+  .hint { display:block }
+  .option-grid-2 { grid-template-columns:1fr 1fr }
+  .filter-actions,.ranking-actions,.faq-cta { flex-direction:column; align-items:stretch; text-align:center }
+  .filter-option input { position:absolute; opacity:0 }
+  .filter-option:focus-within { outline:2px solid var(--navy) }
+  .is-selected { background:var(--green); color:white }
+}
+@media (max-width:570px) {
+  .site-header { padding:10px 12px }
+  .brand { font-size:clamp(14px,4.2vw,18px) }
+  .brand-mark { width:29px }
+  .hero { padding:32px 5%; background-position:58% center }
+  .hero p,.hero a { font-size:12px; padding:4px 9px }
+  .hero a { padding:9px }
+  h1 { margin:12px 0 }
+  .band { font-size:13px; padding:10px 0 }
+  .audience-switch-section,.comparison-section,.ranking-detail-section,.column-section,.faq-section { padding:18px 12px }
+  .audience-switch-section { padding-bottom:0 }
+  h2 { font-size:20px }
+  .heading-line { display:block }
+  .ad { margin:10px 0; padding:6px 9px }
+  .comparison-table tr:has(.rank) { grid-template-columns:repeat(3,minmax(0,1fr)); padding:12px; gap:10px 5px; font-size:13px }
+  .paytner-point { font-size:clamp(10px,3vw,13px); margin-top:2px }
+  .scene { width:26%; height:80px; border-radius:6px; top:12px; left:12px }
+  .company-cell { grid-area:1/1/2/4; margin-left:30%; padding:28px 0 0; min-height:80px; font-size:17px }
+  .rank { grid-area:1/1/2/4; align-self:start; margin-left:30%; font-size:12px }
+  .comparison-table td:nth-last-child(4) { grid-column:1 }
+  .comparison-table td:last-child { grid-column:1/4 }
+  .site-button,.filter-option { font-size:12px }
+  .filter-section,.ranking-card,.faq-cta { padding:14px }
+  .rank-ribbon { top:17px }
+  .ranking-left h3 { font-size:18px }
+  .info-grid,.service-catch,.detail-more-button { font-size:14px }
+  .service-visual { grid-template-columns:1fr; gap:0 }
+  .service-visual img { height:165px }
+  .service-visual div { padding:12px }
+  .column-grid { grid-template-columns:1fr; gap:0 }
+}
+
+.pr-badge { border:1px solid currentColor; border-radius:4px; padding:1px 5px; font-size:12px; letter-spacing:0; color:var(--green) }
+.paytner-note,.ag-disclaimer { display:block; margin-top:5px; font-size:13px; font-weight:normal; line-height:1.65; color:#445368 }
+@media (max-width:760px) {
+  .menu-toggle,.reset-button,.site-button,.top3-detail-button { min-height:44px }
+  .top3-detail-button { display:grid; place-items:center }
+  .comparison-table .ag-disclaimer,.comparison-table .paytner-note { font-size:12px }
+}
